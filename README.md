@@ -1,7 +1,7 @@
 # Hey there, I'm Swasti Gupta! 👋 :)
 
 <p align="left">
-  <img src="https://komarev.com" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=guptaswasti12-code&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ### 🎓 BITS Pilani, Hyderabad Campus | 💻 Aspiring Coder & Health AI Explorer
