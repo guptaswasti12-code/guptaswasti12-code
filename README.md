@@ -28,17 +28,14 @@ I’m challenging myself to build **6 complete projects in 1 month** and focusin
 *(Growing this list one tutorial and project at a time!)*
 
 **Languages & Core**
-![Python](https://shields.io)
+[![Languages](https://skillicons.dev/icons?i=py)](https://skillicons.dev)
 
 **Health AI & Data (Exploring)**
-![NumPy](https://shields.io)
-![Pandas](https://shields.io)
-![PyTorch](https://shields.io)
+*(NumPy • Pandas • PyTorch • Matplotlib)*
 
-**Tools**
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+
+
+
 
 ---
 
