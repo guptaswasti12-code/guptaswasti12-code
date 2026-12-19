@@ -17,7 +17,7 @@ I’m a fresher eager to get into the world of software development , health AI 
 
 ### 🎯 Featured Challenge: `onemonth6projects`
 > *" Three real builds in thirty days."*
-I’m challenging myself to build **6 complete projects in 1 month** and focusing on clean code, real problem-solving, and exploring both  Python scripting and  **Health AI** concepts.
+I’m challenging myself to build **3 complete projects in 1 month** and focusing on clean code, real problem-solving, and exploring both  Python scripting and  **Health AI** concepts.
 
 * 📈 **Progress:** `0 / 3 Projects Completed`
 * 📂 **Follow the journey:** Check out my pinned `onemonth3projects` repo!
