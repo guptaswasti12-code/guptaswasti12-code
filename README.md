@@ -10,17 +10,17 @@ I’m a fresher eager to get into the world of software development , health AI 
 
 * 🔭 **Currently learning:** Core programming fundamentals, Python, etc.
 * 🧬 **Core Interests:** General Software Engineering & **Health AI** (using artificial intelligence to solve real-world healthcare challenges).
-* 🚀 **2027 Main-Goal:** Starting the **# Challenge** **`onemonth6projects`**—building and shipping 6 complete Python & Health AI projects in 30 days.
+* 🚀 **2027 Main-Goal:** Starting the **# Challenge** **`onemonth3projects`**—building and shipping 3 complete Python & Health AI projects in 30 days.
 * 💬 **Ask me about:** Hackathons, late-night campus coffee runs, or cool Health AI ideas.
 
 ---
 
 ### 🎯 Featured Challenge: `onemonth6projects`
-> *" Six real builds in thirty days."*
+> *" Three real builds in thirty days."*
 I’m challenging myself to build **6 complete projects in 1 month** and focusing on clean code, real problem-solving, and exploring both  Python scripting and  **Health AI** concepts.
 
-* 📈 **Progress:** `0 / 6 Projects Completed`
-* 📂 **Follow the journey:** Check out my pinned `onemonth6projects` repo!
+* 📈 **Progress:** `0 / 3 Projects Completed`
+* 📂 **Follow the journey:** Check out my pinned `onemonth3projects` repo!
 
 ---
 
